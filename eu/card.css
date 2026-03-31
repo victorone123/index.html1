@@ -1,0 +1,11 @@
+html{
+    background-color: rgb(162, 116, 168)
+}
+.fotos{
+    height: 530px;
+    display: flex;
+    width: 400px;
+    gap: 10px;
+    margin: 20px;
+    margin-left: 5px;
+    margin-top: 35px;
